@@ -6,6 +6,10 @@ function App() {
     <>
       <div className="App">
         <h1>Avançando em React</h1>
+        {/* Imagem em public */}
+        <div>
+          <img src="/img1.jpg" alt="Logo React" />
+        </div>
       </div>
     </>
   )
