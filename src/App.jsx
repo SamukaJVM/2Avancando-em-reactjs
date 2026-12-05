@@ -25,6 +25,8 @@ function App() {
         <ConditionalRender />
         {/* - Passando props para componente */}
         <ShowUserName name="Samuel" />
+        {/* - Destructuring em props */}
+        <CarDetails brand="Volkswagen" km={50000} color="Prata" />
       </div>
     </>
   )
