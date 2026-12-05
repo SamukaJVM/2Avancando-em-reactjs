@@ -3,6 +3,7 @@ import city from "./assets/city.jpg";
 import CarDetails from './components/CarDetails';
 import ConditionalRender from './components/ConditionalRender';
 import Container from './components/Container';
+import ExecuteFunction from './components/ExecuteFunction';
 import Fragment from './components/Fragment';
 import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
@@ -15,6 +16,10 @@ function App() {
     { id: 2, brand: "KIA", color: "Branco", km: 200000 },
     { id: 3, brand: "Renault", color: "Azul", km: 32000 },
   ]
+
+  function showMessage() {
+    console.log("Evento do componente pai");
+  }
 
   return (
     <>
@@ -59,6 +64,8 @@ function App() {
             <p>Eu tbm, Testando o componente Container</p>
           </div>
         </Container>
+        {/* - Função como prop */}
+        <ExecuteFunction myFunction={showMessage} />
       </div>
     </>
   )
