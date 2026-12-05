@@ -1,5 +1,6 @@
 import './App.css'
 import city from "./assets/city.jpg";
+import CarDetails from './components/CarDetails';
 import ConditionalRender from './components/ConditionalRender';
 import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
@@ -27,6 +28,9 @@ function App() {
         <ShowUserName name="Samuel" />
         {/* - Destructuring em props */}
         <CarDetails brand="Volkswagen" km={50000} color="Prata" />
+        {/* - Reaproveitamento de componentes */}
+        <CarDetails brand="VW" color="Vermelho" km={535} />
+        <CarDetails brand="Fiat" color="Branco" km={0} />
       </div>
     </>
   )
