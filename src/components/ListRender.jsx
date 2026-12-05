@@ -3,11 +3,19 @@ import { useState } from "react";
 const ListRender = () => {
     const [list] = useState(["Matheus", "Pedro", "Josias"]);
 
-    const [users] = useState([
+    const [users, setUsers] = useState([
         { id: 1, name: "Matheus", age: 31 },
         { id: 2, name: "Jones", age: 19 },
         { id: 3, name: "Scorpion", age: 201 },
     ]);
+
+    const deleteRandom = () => {
+        const randomNumber = Math.floor(Math.random() * 4);
+
+        setUsers((prevUsers) => {
+            return prevUsers.filter((user) => randomNumber !== user.id);
+        });
+    };
 
     return (
         <div>
@@ -23,6 +31,7 @@ const ListRender = () => {
                     </li>
                 ))}
             </ul>
+            <button onClick={deleteRandom}>Delete random user</button>
         </div>
     );
 };
