@@ -1,5 +1,6 @@
 import './App.css'
 import city from "./assets/city.jpg";
+import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
 
 function App() {
@@ -16,6 +17,8 @@ function App() {
         </div>
         {/* - useState na prática */}
         <ManageData />
+        {/* - Renderização de lista em componente */}
+        <ListRender />
       </div>
     </>
   )
