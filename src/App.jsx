@@ -3,6 +3,7 @@ import city from "./assets/city.jpg";
 import ConditionalRender from './components/ConditionalRender';
 import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
+import ShowUserName from './components/ShowUserName';
 
 function App() {
 
@@ -22,6 +23,8 @@ function App() {
         <ListRender />
         {/* - Renderização condicional */}
         <ConditionalRender />
+        {/* - Passando props para componente */}
+        <ShowUserName name="Samuel" />
       </div>
     </>
   )
