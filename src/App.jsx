@@ -2,6 +2,7 @@ import './App.css'
 import city from "./assets/city.jpg";
 import CarDetails from './components/CarDetails';
 import ConditionalRender from './components/ConditionalRender';
+import Fragment from './components/Fragment';
 import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
 import ShowUserName from './components/ShowUserName';
@@ -46,6 +47,8 @@ function App() {
             km={car.km}
           />
         ))}
+        {/* fragments */}
+        <Fragment />
       </div>
     </>
   )
