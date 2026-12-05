@@ -1,5 +1,6 @@
 import './App.css'
 import city from "./assets/city.jpg";
+import ConditionalRender from './components/ConditionalRender';
 import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
 
@@ -19,6 +20,8 @@ function App() {
         <ManageData />
         {/* - Renderização de lista em componente */}
         <ListRender />
+        {/* - Renderização condicional */}
+        <ConditionalRender />
       </div>
     </>
   )
