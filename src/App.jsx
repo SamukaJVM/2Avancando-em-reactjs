@@ -2,6 +2,7 @@ import './App.css'
 import city from "./assets/city.jpg";
 import CarDetails from './components/CarDetails';
 import ConditionalRender from './components/ConditionalRender';
+import Container from './components/Container';
 import Fragment from './components/Fragment';
 import ListRender from './components/ListRender';
 import ManageData from './components/ManageData';
@@ -49,6 +50,15 @@ function App() {
         ))}
         {/* fragments */}
         <Fragment />
+        {/* children prop */}
+        <Container>
+          <p>Eu sou do componente superior</p>
+        </Container>
+        <Container>
+          <div>
+            <p>Eu tbm, Testando o componente Container</p>
+          </div>
+        </Container>
       </div>
     </>
   )
