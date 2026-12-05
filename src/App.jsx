@@ -1,5 +1,6 @@
 import './App.css'
 import city from "./assets/city.jpg";
+import ManageData from './components/ManageData';
 
 function App() {
 
@@ -13,6 +14,8 @@ function App() {
           {/* Imagem em <source />assets */}
           <img src={city} alt="Cidade" />
         </div>
+        {/* - useState na prática */}
+        <ManageData />
       </div>
     </>
   )
